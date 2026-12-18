@@ -2,6 +2,12 @@
 
 Analysis code and results for *Machine Learning Enhances Accuracy of Partial Mouth Diagnostics for Periodontitis: A Multi-Cohort Study*. The workflow prepares periodontal examination data, fits the Perio6 generative classifier, searches for partial-mouth tooth combinations, and compares classifier performance across study cohorts.
 
+The guide traces manuscript figures and tables to their analysis code and inputs. Line numbers and candidate results refer to the December 2026 research workspace. Some local files, including the interactive index, are outside this repository.
+
+[![Perio6 research file guide linking manuscript results to analyses and inputs](res/overview.svg)](res/overview.svg)
+
+[Open the full-size research file guide](res/overview.svg)
+
 ## Browse the results
 
 Open [`Year-2-Wrap-Ups.html`](Year-2-Wrap-Ups.html) in a browser after cloning or downloading the repository. Keep [`Year-2-Wrap-Ups_files/`](Year-2-Wrap-Ups_files/) next to the HTML for its figures. The [`res/`](res/) directory contains selected figures, fitted NHANES models, and processed data for the analysis.
